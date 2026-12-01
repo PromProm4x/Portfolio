@@ -5,7 +5,7 @@ export const profile = {
   about: 'I’m a second-year Information Technology student at the National Polytechnic Institute of Angkor in Siem Reap, Cambodia. Through coursework, personal practice, and team projects, I’m building a foundation in software development and learning to turn ideas into useful experiences.',
   image: '/images/portrait.webp', // replace with your photo in public/images/
   cv: '/cv.pdf',
-  email: 'romp453@gmail.com', phone: '', location: 'Siem Reap, Cambodia',
+  email: 'romp453@gmail.com', phone: '099 66 79 19 / 096 92 90 516', location: 'Siem Reap, Cambodia',
   education: { institution: 'National Polytechnic Institute of Angkor', abbreviation: 'N.P.I.A.', field: 'Information Technology', status: '2nd-year student', location: 'Siem Reap, Cambodia' },
   // Replace these facts as your experience evolves; no achievements are invented.
   stats: [{ value: 'Champion', label: 'Robotics & Coding', icon: 'experience' }, { value: '7+', label: 'Featured Projects', icon: 'projects' }, { value: 'N.P.I.A.', label: 'Education & Tech', icon: 'clients' }, { value: 'Always', label: 'Innovating & building', icon: 'satisfaction' }],
