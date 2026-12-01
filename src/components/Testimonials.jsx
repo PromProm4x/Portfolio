@@ -1,0 +1,5 @@
+import React from 'react';
+import { Quote, UserRound } from 'lucide-react';
+import { testimonials } from '../data/testimonials';
+import { Reveal,SectionHeading } from './Shared';
+export default function Testimonials(){return <section id="testimonials" className="section section-border"><div className="container testimonial-layout"><Reveal><SectionHeading eyebrow="KIND WORDS" title={<>Good work starts <span className="muted-heading">with good people.</span></>}/><p className="body-copy">A little space for the people and collaborations that make it all worthwhile.</p></Reveal>{testimonials.map(t=><Reveal key={t.name}><blockquote className="quote-card"><div className="quote-top"><Quote size={27}/>{t.sample&&<span className="sample-inline">SAMPLE TESTIMONIAL</span>}</div><p>“{t.feedback}”</p><div className="quote-person">{t.image?<img src={t.image} alt="" loading="lazy"/>:<span className="avatar"><UserRound size={20}/></span>}<div><strong>{t.name}</strong><span>{t.title}</span></div></div></blockquote></Reveal>)}</div></section>}

@@ -1,0 +1,5 @@
+import React from 'react';
+import { ArrowUpRight, BookOpen } from 'lucide-react';
+import { blogs } from '../data/blogs';
+import { Reveal,SectionHeading } from './Shared';
+export default function Blog(){return <section id="blog" className="section section-border"><div className="container"><Reveal><div className="section-top"><SectionHeading eyebrow="NOTES & IDEAS" title={<>Thoughts from <span className="muted-heading">the journey.</span></>} description="A space for sharing what I learn along the way."/><span className="section-index">04 / THE JOURNAL</span></div></Reveal><div className="blog-grid">{blogs.map((b,i)=><Reveal key={b.title} delay={i*.08}><article className="blog-card"><div className="blog-visual">{b.image?<img src={b.image} alt="" loading="lazy"/>:<BookOpen size={34} strokeWidth={1.2}/>} {b.sample&&<span className="sample-tag">SAMPLE</span>}</div><div><div className="blog-meta">{b.category} <span>·</span> {b.date||'DATE TO BE ADDED'}</div><h3>{b.title}</h3><p>{b.description}</p>{b.url&&<a className="text-link" href={b.url}>Read article <ArrowUpRight size={15}/></a>}</div></article></Reveal>)}</div></div></section>}
